@@ -1,0 +1,29 @@
+CSD feature names:
+['acf_width_halfmax_samples', 'acf_width_halfmax_seconds', 'acf_halfwidth_halfmax_samples', 'acf_halfwidth_halfmax_seconds', 'acf_lag1', 'acf_lag_25ms', 'acf_lag_50ms', 'acf_lag_100ms', 'acf_integrated_time_seconds', 'acf_decay_tau_seconds', 'acf_first_zero_samples', 'acf_first_zero_seconds', 'ar1_phi', 'ar1_distance_to_instability', 'return_rate_per_second']
+
+Extracting features from continuous data with internal segmentation...
+   Segment_No  Start_Sample  ...  delta_beta_ratio  theta_beta_ratio
+0           1             0  ...         63.434931          0.200144
+1           2          1280  ...         65.161930          0.293932
+2           3          2560  ...         51.879941          0.200402
+3           4          3840  ...         54.135143          0.181377
+4           5          5120  ...         59.117757          0.215987
+
+[5 rows x 44 columns]
+Feature table shape: (6, 44)
+Saved: /mnt/data/DIHC_CSDFeatureManager_v4/validation_outputs/main_demo_csd_features.csv
+Saved: /mnt/data/DIHC_CSDFeatureManager_v4/validation_outputs/main_demo_csd_features_from_segments.csv
+
+All demonstration checks passed.
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/generated/interface/models.py", line 30820, in hydrate_crdt_from_proto
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.

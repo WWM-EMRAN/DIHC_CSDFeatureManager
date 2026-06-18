@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dihc-csd-feature-manager"
+version = "1.0.0"
+description = "DIHC-style per-channel EEG CSD feature manager with built-in segmentation."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.22",
+    "pandas>=1.5",
+    "scipy>=1.9",
+    "tqdm>=4.60"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["DIHC_CSDFeatureManager*"]
